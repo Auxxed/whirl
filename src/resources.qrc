@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="Reel.qml">Reel.qml</file>
+        <file alias="ChoiceCard.qml">ChoiceCard.qml</file>
+        <file alias="Confetti.qml">Confetti.qml</file>
+        <file alias="KeyButton.qml">KeyButton.qml</file>
+        <file alias="WheelEditor.qml">WheelEditor.qml</file>
+        <file alias="whirl.svg">../share/whirl.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+        <file alias="i18n/da.json">i18n/da.json</file>
+    </qresource>
+</RCC>

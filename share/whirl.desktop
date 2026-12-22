@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Whirl
+Comment=Can't decide? Spin for a game, a dinner or anything else
+Comment[da]=Kan du ikke beslutte dig? Drej om et spil, en middag eller hvad som helst
+Exec=whirl
+Icon=whirl
+Terminal=false
+Categories=Utility;
+Keywords=random;picker;wheel;spin;decide;
+StartupWMClass=whirl
